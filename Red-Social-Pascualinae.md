@@ -39,7 +39,7 @@ Cada decisión tomada durante el diseño deberá estar sustentada técnicamente.
 
 **Foto:**
 
-<img src="<img width="900" height="1600" alt="juan pablo" src="https://github.com/user-attachments/assets/b7d45924-3cdb-493a-bc2f-27fab14820cd" />" width="200">
+<img src="https://github.com/user-attachments/assets/b7d45924-3cdb-493a-bc2f-27fab14820cd" width="200" alt="Juan Pablo">
 
 
 ---
@@ -48,7 +48,7 @@ Cada decisión tomada durante el diseño deberá estar sustentada técnicamente.
 
 **Foto:**
 
-<img src="<img width="1080" height="1920" alt="1000179094" src="https://github.com/user-attachments/assets/8361c461-50f7-4df4-889d-682e946e131c" />" width="200"> 
+<img src="https://github.com/user-attachments/assets/8361c461-50f7-4df4-889d-682e946e131c" width="200" alt="Zarith Ximena">
 
 
 ---
@@ -57,7 +57,7 @@ Cada decisión tomada durante el diseño deberá estar sustentada técnicamente.
 
 **Foto:**
 
-<img src="<img width="899" height="1599" alt="meli" src="https://github.com/user-attachments/assets/f61d4374-a29b-4302-8434-f0f3a5379a59" />" width="200"> 
+<img src="https://github.com/user-attachments/assets/f61d4374-a29b-4302-8434-f0f3a5379a59" width="200" alt="Melisa">
 
 
 ---
@@ -66,4 +66,4 @@ Cada decisión tomada durante el diseño deberá estar sustentada técnicamente.
 
 **Foto:**
 
-<img src="<img width="1200" height="1600" alt="mariana" src="https://github.com/user-attachments/assets/8b42248c-4797-4759-b5b3-8ab3a9c1f3b1" />" width="200"> 
+<img src="https://github.com/user-attachments/assets/8b42248c-4797-4759-b5b3-8ab3a9c1f3b1" width="200" alt="Mariana">
